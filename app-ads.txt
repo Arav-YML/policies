@@ -1,0 +1,14 @@
+# app-ads.txt — EPICMIND LABS
+# Required by ad networks to authorize ad serving for your apps.
+
+# Google AdMob
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+
+# AppLovin MAX
+applovin.com, YOUR_APPLOVIN_PUBLISHER_ID, DIRECT, 1f83c955ec503be5
+
+# Meta Audience Network
+facebook.com, YOUR_META_PROPERTY_ID, DIRECT
+
+# Unity Ads
+unity.com, YOUR_UNITY_GAME_ID, DIRECT, 96cabb5fbdde37a7
